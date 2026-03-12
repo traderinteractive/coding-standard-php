@@ -1,6 +1,7 @@
 {
     "name": "traderinteractive/coding-standard",
     "description": "DWS Coding standard",
+    "type": "phpcodesniffer-standard",
     "keywords": ["phpcs", "coding", "standard"],
     "authors": [
         {
